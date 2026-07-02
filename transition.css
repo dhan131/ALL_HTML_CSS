@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+height: 100vh;
+background-color: cadetblue;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.outer>.inner{
+height: 300px;
+width: 300px;
+background-color: rgb(237, 100, 100);
+/* align-items: center; */
+/* transition-property:1s ease 0.3 ; */
+/* transition-duration: 2s;
+transition-timing-function: ease-in-out;
+transition-delay: 1s; */
+transition: all 1s ease-in-out ;
+
+}
+.outer>.inner:hover{
+    background-color: yellowgreen;
+    border-radius: 50%;
+}

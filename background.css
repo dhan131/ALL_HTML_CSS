@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(to top right, rgb(255, 255, 9),rgb(255, 166, 1));
+    /* background-color: chartreuse; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.outer >.inner{
+    height: 500px;
+    width: 900px;
+    background-color: rgb(7, 244, 165);
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.q6hZje2eMTI8NiUpw1k7QQHaE0?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}

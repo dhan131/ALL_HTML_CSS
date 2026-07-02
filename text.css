@@ -1,0 +1,19 @@
+.header>h1
+{
+ text-align: center;
+ text-transform: capitalize;
+ letter-spacing: 2px;
+ color: rgb(235, 19, 105);
+ text-shadow: 3px 3px 4px rgb(2, 86, 231);
+ 
+
+}
+.header>p
+{
+    font-size: 20px;
+    text-align: justify;
+    word-spacing: 10px;
+    text-indent: 100px;
+    line-height: 30px;
+    
+} 

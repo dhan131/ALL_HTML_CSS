@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    height: 100vh;
+    background:linear-gradient(to right top,rgb(238, 84, 207),rgb(17, 188, 17));
+    display: flex;
+    justify-content: space-around;
+    /* flex-direction: row; */
+align-items: center;
+    
+}
+main >.box{
+    height:300px ;
+    width: 300px;
+    background-color: rgb(47, 192, 232);
+    display: flex;
+    border: 2px solid blanchedalmond;
+    justify-content: center;
+
+    
+}
+main >#b1{
+    background-color: rgb(165, 42, 42);
+}
+main >#b2{
+    background-color: rgb(224, 39, 227);
+transition: all 1s ease;
+}
+main >#b3{
+    background-color: rgb(46, 205, 230);
+}
+main >#b4{
+    background-color: rgb(232, 82, 125);
+}
+#b1:hover{
+    background-color: rgb(255, 115, 0);
+    transition: all 1s ease;
+    transform: scale(2);
+    border-radius: 30px;
+    box-shadow: 2px 5px 5px blanchedalmond;
+    /* transform: translateY(-200PX); */
+}
+main> #b2:hover{
+    background-color: rgb(76, 0, 255);
+    transition: all 1s linear;
+    transform: scale(0.6);
+    border-radius: 30px;
+    box-shadow: 2px 5px 5px rgb(224, 142, 20);
+    transform:rotate(360deg);
+    transform: translateX(300px);
+}
+#b3:hover{
+    background-color: rgb(221, 242, 30);
+    transition: all 1s ease-in;
+    /* transform: scale(2); */
+    border-radius: 30px;
+    box-shadow: 2px 5px 5px blanchedalmond;
+    /* transform: translateY(200px); */
+    translate: 200px -500px;
+}
+#b4:hover{
+    background-color: rgb(0, 255, 119);
+    transition: all 1s ease-in-out;
+    transform: scale(0.5);
+    border-radius: 30px;
+    box-shadow: 2px 5px 5px blanchedalmond;
+    /* transform: translateX(-200px); */
+    /* translate: -300px 200px; */
+    transform: skew(30deg);
+}

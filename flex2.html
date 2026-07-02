@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex wrap</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        main{
+            min-height: 100vh;
+            background-color: lightsalmon;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap:30px;
+
+        }
+        main>.box{
+            height: 25opx;
+            width: 300px;
+            border: 2px double  silver;
+             display: flex;
+
+        }
+    </style>
+
+</head>
+<body>
+    <main>
+        <div class="box">box-1</div>
+        <div class="box">1box-3</div>
+        <div class="box">1box-4</div>
+        <div class="box">1box-5</div>
+        <div class="box">1box-6</div>
+        <div class="box">1box-7</div>
+        <div class="box">1box-8</div>
+        <div class="box">1box-9</div>
+        <div class="box">1box-10</div>
+        <div class="box">1box-11</div>
+    </main>
+</body>
+</html>

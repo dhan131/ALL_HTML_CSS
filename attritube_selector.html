@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute selector</title>
+    <style>
+        header{
+            text-align: center;
+           background-color: rgb(72, 227, 227);
+           height: 200px;
+           border-radius: 70px;
+           box-shadow: 3px 5px 7px rgb(33, 5, 218);
+        }
+        header>h1
+        {
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: rgb(244, 241, 243);
+        text-shadow: 3px 3px 2px rgb(19, 55, 198);
+        }
+        main 
+        { 
+          background-color: rgb(66, 248, 96);
+          height: 350px;
+          border-radius: 90px;
+           box-shadow: 3px 5px 7px rgb(84, 92, 1);
+           margin-top: 20px;
+           padding-top: 20px;
+        }
+        main>form
+        {
+            background-color: rgb(24, 132, 233);
+            width: 350px;
+            margin: auto;
+            padding: 15px 25px;
+            border-radius: 25px;
+            box-shadow:3px 2px 7px white;
+        }
+        main>form>label
+        {
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing:1.4px ;
+        }
+        form>input[type="password"]
+        {
+            background-color: rgb(151, 188, 208);
+
+        }
+        form>input[type="text"]
+        {
+            background-color: bisque;
+
+        }
+        form>button[type="submit"]
+        {
+            background-color: chartreuse;
+        }
+        form>button[type="reset"]
+        {
+            background-color: #0935e6;
+        }
+        form>button
+        {
+            width:40%;
+            border-radius: 10px;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+        }
+        form>button:hover
+        {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Attribute selector</h1>
+    </header>
+    <main>
+        <form action="">
+            <label for="">Name</label>
+            <input type="text">
+            <br><br>
+            <label for="">Password</label>
+            <input type="password">
+            <br><br>
+        
+            <label for="">student id</label>
+            <input type="text">
+            <br><br>
+            
+            <button type="submit">register</button>
+            <button type="reset">reset</button>
+        </form>
+    </main>
+</body>
+</html>

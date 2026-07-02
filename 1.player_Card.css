@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding: 0;
+   
+    box-sizing: border-box;
+}
+body{
+ background:linear-gradient(to right top, blue,yellow);
+}
+main{
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    
+}
+div>h1{
+letter-spacing: 1.2px;
+text-transform: capitalize;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+div>p{
+   text-align: center;
+    text-transform: capitalize;
+    line-height: 20px;
+    color: rgb(234, 7, 234);
+}
+#pht1
+{
+    background:linear-gradient(to right top,rgb(225, 225, 70) ,rgb(235, 243, 9));
+    height: 500px;
+    width: 900px;
+    border-radius: 20px;
+   
+
+}
+#pht2
+{
+    background: linear-gradient(to right top ,red,brown);
+    height: 500px;
+    width: 900px;
+    border-radius: 20px;
+
+}
+#pht3
+{
+    background:linear-gradient(to right top,blue,skyblue);
+    height: 500px;
+    width: 900px;
+    border-radius: 20px;
+}
+div{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: auto 50px;
+}
+img{
+    display: flex;
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+    
+}
